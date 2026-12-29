@@ -8,13 +8,13 @@
   // For what is written by this file; the rest is in index.html and lang-vi.js.
   var WORDS = {
     en: {
-      noLink: "The Steam page is not linked yet. Put the app id into config.js.",
+      noLink: "Cannot be added to Wishlist at this time.",
       slots: { muzzle: "Muzzle", sight: "Sight", under: "Underbarrel", mag: "Magazine", stock: "Stock" },
       mods: { supp: "Suppressor", comp: "Compensator", lbarrel: "Long barrel", reddot: "Red dot", scope4: "4x scope", scope8: "8x scope", vgrip: "Vertical grip", agrip: "Angled grip", laser: "Laser", light: "Flashlight", xmag: "Extended", fmag: "Fast", hstock: "Heavy", lstock: "Light" },
       stats: { damage: "Damage", range: "Range", spread: "Spread", recoil: "Recoil", mag: "Magazine", reload: "Reload", noise: "Noise", weight: "Weight" }
     },
     vi: {
-      noLink: "Chưa có link trang Steam. Điền app id vào file config.js.",
+      noLink: "Hiện tại chưa thể Wishlist.",
       slots: { muzzle: "Đầu nòng", sight: "Ống ngắm", under: "Dưới nòng", mag: "Băng đạn", stock: "Báng súng" },
       mods: { supp: "Giảm thanh", comp: "Bù giật", lbarrel: "Nòng dài", reddot: "Chấm đỏ", scope4: "Kính 4x", scope8: "Kính 8x", vgrip: "Tay cầm đứng", agrip: "Tay cầm nghiêng", laser: "Laser", light: "Đèn pin", xmag: "Mở rộng", fmag: "Thay nhanh", hstock: "Báng nặng", lstock: "Báng nhẹ" },
       stats: { damage: "Sát thương", range: "Tầm bắn", spread: "Độ tản", recoil: "Độ giật", mag: "Băng đạn", reload: "Nạp đạn", noise: "Tiếng ồn", weight: "Cân nặng" }
