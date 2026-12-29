@@ -1,1 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Extraction: top-down extraction shooter</title>
+<meta name="description" content="A top-down pixel art extraction shooter for one to four players. Go in, take what you can carry, and reach an exit alive. Wishlist on Steam.">
+<meta name="theme-color" content="#15110e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Project Extraction">
+<meta property="og:description" content="A top-down pixel art extraction shooter for one to four players. Go in, take what you can carry, and reach an exit alive.">
+<meta property="og:image" content="img/shots/coop.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%2315803d'/%3E%3Cpath fill='%23fff' d='M2 7h7V4h2v1h1v1h1v1h1v2h-1v1h-1v1h-1v1H9V9H2z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#raid" data-t="skip">Skip to content</a>
 
+<header class="hud">
+  <a class="hud-name" href="#top" aria-label="Project Extraction"><b>Project</b> <b>Extraction</b></a>
+  <div class="hud-exit" aria-hidden="true"><span data-t="hud.exit">Exit</span> <output id="far">0 m</output><i></i></div>
+  <div class="hud-lang" role="group" aria-label="Language / Ngôn ngữ">
+    <button type="button" data-lang="en" aria-pressed="true" lang="en" aria-label="English">EN</button><button type="button" data-lang="vi" aria-pressed="false" lang="vi" aria-label="Tiếng Việt">VI</button>
+  </div>
+  <a class="wish wish-small" data-wishlist href="#wishlist"><span data-t="wish.short">Wishlist</span></a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-shot" src="img/shots/hero.webp" width="1920" height="1080" fetchpriority="high" data-t-alt="alt.hero" alt="The rooftop of the power plant: a helicopter waits on the pad while the dead close in">
+    <div class="hero-words">
+      <h1><img src="img/ui/title.png" width="69" height="22" alt="Project Extraction"></h1>
+      <p class="hero-line" data-t="hero.line">The loot is only yours once you get out.</p>
+      <p class="hero-more" data-t="hero.more">A top-down extraction shooter for one to four players. Raid a fallen airport and a dead nuclear plant, and reach an exit before the clock runs out.</p>
+      <a class="wish" data-wishlist href="#wishlist"><span data-t="wish">Wishlist on Steam</span></a>
+    </div>
+  </section>
+
+  <section class="raid wrap" id="raid">
+    <h2 data-t="raid.h">One raid</h2>
+    <ol class="steps">
+      <li>
+        <img src="img/shots/enter.webp" width="960" height="540" loading="lazy" data-t-alt="alt.enter" alt="A player with a flashlight on the road to the airport, among burnt cars">
+        <h3 data-t="raid.1">Go in</h3>
+        <p data-t="raid.1p">Pack a gun, armor and medicine, then pick a place on the map. Where you start changes from raid to raid.</p>
+      </li>
+      <li>
+        <img src="img/shots/loot.webp" width="1280" height="720" loading="lazy" data-t-alt="alt.loot" alt="The backpack open beside a cracked safe with a saxophone in it">
+        <h3 data-t="raid.2">Search everything</h3>
+        <p data-t="raid.2p">Lockers, crates, safes, the dead. Everything takes up room in your backpack, and every kilo of gun slows you down.</p>
+      </li>
+      <li>
+        <img src="img/shots/exit.webp" width="1280" height="720" loading="lazy" data-t-alt="alt.exit" alt="A player holds out beside an exit sign and green smoke">
+        <h3 data-t="raid.3">Get out</h3>
+        <p data-t="raid.3p">Hold the exit until it takes you. Die, and all you wore and carried is gone. Only the safe box comes home.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="loot">
+    <ul class="belt" aria-hidden="true"><li class="r0"><img src="img/loot/bolt.png" alt="" loading="lazy"></li><li class="r0"><img src="img/loot/soda.png" alt="" loading="lazy"></li><li class="r0"><img src="img/loot/bandage.png" alt="" loading="lazy"></li><li class="r1"><img src="img/loot/battery.png" alt="" loading="lazy"></li><li class="r1"><img src="img/loot/cash.png" alt="" loading="lazy"></li><li class="r1"><img src="img/loot/medkit.png" alt="" loading="lazy"></li><li class="r2"><img src="img/loot/actioncam.png" alt="" loading="lazy"></li><li class="r2"><img src="img/loot/typer.png" alt="" loading="lazy"></li><li class="r3"><img src="img/loot/ammonite.png" alt="" loading="lazy"></li><li class="r3"><img src="img/loot/chess.png" alt="" loading="lazy"></li><li class="r3"><img src="img/loot/sax.png" alt="" loading="lazy"></li><li class="r3"><img src="img/loot/goblet.png" alt="" loading="lazy"></li><li class="r4"><img src="img/loot/goldbar.png" alt="" loading="lazy"></li><li class="r4"><img src="img/loot/trophy.png" alt="" loading="lazy"></li><li class="r4"><img src="img/loot/painting.png" alt="" loading="lazy"></li><li class="r4"><img src="img/loot/goldrecord.png" alt="" loading="lazy"></li><li class="r4"><img src="img/loot/emerald.png" alt="" loading="lazy"></li><li class="r4"><img src="img/loot/crystalskull.png" alt="" loading="lazy"></li><li class="r4"><img src="img/loot/goldship.png" alt="" loading="lazy"></li><li class="r5"><img src="img/loot/diamond.png" alt="" loading="lazy"></li><li class="r5"><img src="img/loot/crown.png" alt="" loading="lazy"></li><li class="r5"><img src="img/loot/rcore.png" alt="" loading="lazy"></li><li class="r5"><img src="img/loot/uranium.png" alt="" loading="lazy"></li><li class="r5"><img src="img/loot/rubik.png" alt="" loading="lazy"></li></ul>
+    <div class="wrap locks-row">
+      <div>
+        <h2 data-t="loot.h">Over 800 items, and the best are locked away</h2>
+        <p data-t="loot.p">Most of it is bolts and soda. Some of it is a golden ship. Safes open with one of four locks, each played by hand while the raid goes on around you. Get it wrong too often and the alarm calls everything nearby.</p>
+      </div>
+      <ul class="locks">
+        <li><img src="img/ui/safe-dial.webp" width="423" height="363" loading="lazy" alt=""><span data-t="lock.dial">Stop the dial</span></li>
+        <li><img src="img/ui/safe-pick.webp" width="423" height="363" loading="lazy" alt=""><span data-t="lock.pick">Pick the lock</span></li>
+        <li><img src="img/ui/safe-keypad.webp" width="423" height="363" loading="lazy" alt=""><span data-t="lock.key">Repeat the code</span></li>
+        <li><img src="img/ui/safe-drill.webp" width="423" height="363" loading="lazy" alt=""><span data-t="lock.drill">Drill, but not too hot</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="foes" id="foes">
+    <div class="wrap">
+      <h2 data-t="foes.h">Learn who is coming</h2>
+      <p class="lead" data-t="foes.p">Ordinary zombies come in numbers, with acid spitters, bloated ones that explode, and rats among them. These ten need a plan.</p>
+      <ul class="foe-list">
+        <li class="foe foe-runner"><div class="foe-stage"><i class="sprite" style="--w:27;--h:38;--t:0.64s;background-image:url(img/foes/runner.png)"></i></div>
+          <h3 data-t="foe.runner.n">Runner</h3><p data-t="foe.runner.d">Breaks into a sprint and throws itself at you, teeth first.</p></li>
+        <li class="foe foe-crawler"><div class="foe-stage"><i class="sprite" style="--w:36;--h:28;--t:0.95s;background-image:url(img/foes/crawler.png)"></i></div>
+          <h3 data-t="foe.crawler.n">Crawler</h3><p data-t="foe.crawler.d">Grabs your leg from the floor. You are slow until you shake it off.</p></li>
+        <li class="foe foe-riot"><div class="foe-stage"><i class="sprite" style="--w:28;--h:42;--t:0.95s;background-image:url(img/foes/riot.png)"></i></div>
+          <h3 data-t="foe.riot.n">Riot</h3><p data-t="foe.riot.d">Its shield stops bullets. Break it, or get around it.</p></li>
+        <li class="foe foe-screamer"><div class="foe-stage"><i class="sprite" style="--w:36;--h:42;--t:0.95s;background-image:url(img/foes/screamer.png)"></i></div>
+          <h3 data-t="foe.screamer.n">Screamer</h3><p data-t="foe.screamer.d">One scream and your screen swims. You barely move for four seconds.</p></li>
+        <li class="foe foe-thrower"><div class="foe-stage"><i class="sprite" style="--w:35;--h:41;--t:0.95s;background-image:url(img/foes/thrower.png)"></i></div>
+          <h3 data-t="foe.thrower.n">Thrower</h3><p data-t="foe.thrower.d">Keeps its distance and throws bricks, bottles and lumps of concrete.</p></li>
+        <li class="foe foe-burned"><div class="foe-stage"><i class="sprite" style="--w:26;--h:46;--t:0.9s;background-image:url(img/foes/burned.png)"></i></div>
+          <h3 data-t="foe.burned.n">Burned</h3><p data-t="foe.burned.d">Still on fire. Touch it and so are you. Heavy rain puts it out.</p></li>
+        <li class="foe foe-hazmat"><div class="foe-stage"><i class="sprite" style="--w:42;--h:43;--t:1s;background-image:url(img/foes/hazmat.png)"></i></div>
+          <h3 data-t="foe.hazmat.n">Hazmat</h3><p data-t="foe.hazmat.d">Its tank bursts a second after it dies. The gas drives other zombies mad.</p></li>
+        <li class="foe foe-shock"><div class="foe-stage"><i class="sprite" style="--w:43;--h:61;--t:0.85s;background-image:url(img/foes/shock.png)"></i></div>
+          <h3 data-t="foe.shock.n">Shocker</h3><p data-t="foe.shock.d">A live cable on legs. Its current locks you in place.</p></li>
+        <li class="foe foe-hound"><div class="foe-stage"><i class="sprite" style="--w:20;--h:29;--t:0.6s;background-image:url(img/foes/hound.png)"></i></div>
+          <h3 data-t="foe.hound.n">Hound</h3><p data-t="foe.hound.d">Small, fast, and on you before you have finished reloading.</p></li>
+        <li class="foe foe-brute"><div class="foe-stage"><i class="sprite" style="--w:68;--h:84;--t:1.15s;background-image:url(img/foes/brute.png)"></i></div>
+          <h3 data-t="foe.brute.n">Brute</h3><p data-t="foe.brute.d">Slams the ground with one huge arm. Do not be in front of it.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="boss">
+    <img class="boss-shot" src="img/shots/boss.webp" width="1280" height="720" loading="lazy" data-t-alt="alt.boss" alt="A player fires at the Reactor Keeper in the turbine hall">
+    <div class="wrap boss-in">
+      <div class="boss-words">
+        <h2 data-t="boss.h">The Reactor Keeper</h2>
+        <p data-t="boss.p">Some raids on the nuclear plant end with him. He spits acid across the room, leaps on you from far away and splits the floor with his fists. Below half health, he gets faster.</p>
+      </div>
+      <i class="sprite boss-sprite" aria-hidden="true" style="--w:155;--h:195;--t:1.9s;background-image:url(img/foes/bosssmash.png)"></i>
+    </div>
+  </section>
+
+  <section class="wrap duo">
+    <img src="img/shots/outpost.webp" width="1280" height="720" loading="lazy" data-t-alt="alt.outpost" alt="Reliberty soldiers at an outpost, alerted, behind sandbags and an armored car">
+    <div>
+      <h2 data-t="rel.h">Not everyone here is dead</h2>
+      <p data-t="rel.p">Reliberty soldiers hold outposts across the airport, and they move between raids. They see, hear, call to each other and throw grenades. They hate the monsters too, which you can use.</p>
+    </div>
+  </section>
+
+  <section class="guns" id="guns">
+    <div class="wrap">
+      <h2 data-t="guns.h">Build it at the bench</h2>
+      <p class="lead" data-t="guns.p">42 guns, and over 300 attachments made for them one by one. Try four of them here: the parts and the numbers are the game's own.</p>
+      <div class="bench" id="bench">
+        <div class="bench-tabs" role="group" data-t-aria="bench.tabs" aria-label="Choose a gun"></div>
+        <div class="bench-mat"><div class="bench-gun" role="img" aria-label=""></div></div>
+        <dl class="bench-stats" aria-live="polite"></dl>
+        <div class="bench-slots"></div>
+      </div>
+      <details class="rack">
+        <summary data-t="rack">See all 42 guns</summary>
+        <ul>
+          <li><img src="img/rack/m4.png" width="118" height="42" loading="lazy" alt="M4A1"><span>M4A1</span></li>
+          <li><img src="img/rack/akm.png" width="123" height="40" loading="lazy" alt="AKM"><span>AKM</span></li>
+          <li><img src="img/rack/scar.png" width="124" height="42" loading="lazy" alt="SCAR-H"><span>SCAR-H</span></li>
+          <li><img src="img/rack/aug.png" width="111" height="40" loading="lazy" alt="AUG"><span>AUG</span></li>
+          <li><img src="img/rack/famas.png" width="107" height="42" loading="lazy" alt="FAMAS"><span>FAMAS</span></li>
+          <li><img src="img/rack/g36c.png" width="111" height="42" loading="lazy" alt="G36C"><span>G36C</span></li>
+          <li><img src="img/rack/groza.png" width="107" height="42" loading="lazy" alt="OTs-14 Groza"><span>OTs-14 Groza</span></li>
+          <li><img src="img/rack/val.png" width="114" height="32" loading="lazy" alt="AS Val"><span>AS Val</span></li>
+          <li><img src="img/rack/g11.png" width="95" height="41" loading="lazy" alt="HK G11"><span>HK G11</span></li>
+          <li><img src="img/rack/sks.png" width="123" height="36" loading="lazy" alt="SKS"><span>SKS</span></li>
+          <li><img src="img/rack/svd.png" width="126" height="39" loading="lazy" alt="SVD"><span>SVD</span></li>
+          <li><img src="img/rack/mk14.png" width="119" height="38" loading="lazy" alt="Mk 14 EBR"><span>Mk 14 EBR</span></li>
+          <li><img src="img/rack/fg42.png" width="125" height="34" loading="lazy" alt="FG 42"><span>FG 42</span></li>
+          <li><img src="img/rack/garand.png" width="126" height="28" loading="lazy" alt="M1 Garand"><span>M1 Garand</span></li>
+          <li><img src="img/rack/mosin.png" width="126" height="29" loading="lazy" alt="Mosin"><span>Mosin</span></li>
+          <li><img src="img/rack/awm.png" width="126" height="35" loading="lazy" alt="AWM"><span>AWM</span></li>
+          <li><img src="img/rack/marlin.png" width="120" height="27" loading="lazy" alt="Marlin 1894"><span>Marlin 1894</span></li>
+          <li><img src="img/rack/crossbow.png" width="107" height="34" loading="lazy" alt="Crossbow"><span data-t="gun.crossbow">Crossbow</span></li>
+          <li><img src="img/rack/mp5.png" width="100" height="42" loading="lazy" alt="MP5"><span>MP5</span></li>
+          <li><img src="img/rack/mp40.png" width="123" height="42" loading="lazy" alt="MP40"><span>MP40</span></li>
+          <li><img src="img/rack/ump45.png" width="97" height="42" loading="lazy" alt="UMP45"><span>UMP45</span></li>
+          <li><img src="img/rack/uzi.png" width="103" height="42" loading="lazy" alt="Uzi"><span>Uzi</span></li>
+          <li><img src="img/rack/vector.png" width="104" height="42" loading="lazy" alt="Vector"><span>Vector</span></li>
+          <li><img src="img/rack/p90.png" width="97" height="40" loading="lazy" alt="P90"><span>P90</span></li>
+          <li><img src="img/rack/evo3.png" width="110" height="42" loading="lazy" alt="Scorpion EVO 3"><span>Scorpion EVO 3</span></li>
+          <li><img src="img/rack/bizon.png" width="112" height="33" loading="lazy" alt="PP-19 Bizon"><span>PP-19 Bizon</span></li>
+          <li><img src="img/rack/ppsh.png" width="119" height="42" loading="lazy" alt="PPSh-41"><span>PPSh-41</span></li>
+          <li><img src="img/rack/thompson.png" width="117" height="42" loading="lazy" alt="Thompson"><span>Thompson</span></li>
+          <li><img src="img/rack/m249.png" width="123" height="38" loading="lazy" alt="M249"><span>M249</span></li>
+          <li><img src="img/rack/pkm.png" width="124" height="34" loading="lazy" alt="PKM"><span>PKM</span></li>
+          <li><img src="img/rack/bar.png" width="126" height="30" loading="lazy" alt="M1918 BAR"><span>M1918 BAR</span></li>
+          <li><img src="img/rack/m870.png" width="122" height="25" loading="lazy" alt="M870"><span>M870</span></li>
+          <li><img src="img/rack/spas.png" width="123" height="34" loading="lazy" alt="SPAS-12"><span>SPAS-12</span></li>
+          <li><img src="img/rack/s12k.png" width="117" height="37" loading="lazy" alt="S12K"><span>S12K</span></li>
+          <li><img src="img/rack/dbarrel.png" width="124" height="27" loading="lazy" alt="Double barrel"><span data-t="gun.dbarrel">Double barrel</span></li>
+          <li><img src="img/rack/sawed.png" width="84" height="34" loading="lazy" alt="Sawed-off"><span data-t="gun.sawed">Sawed-off</span></li>
+          <li><img src="img/rack/m79.png" width="111" height="35" loading="lazy" alt="M79"><span>M79</span></li>
+          <li><img src="img/rack/g17.png" width="55" height="40" loading="lazy" alt="G17"><span>G17</span></li>
+          <li><img src="img/rack/g18.png" width="55" height="40" loading="lazy" alt="Glock 18"><span>Glock 18</span></li>
+          <li><img src="img/rack/m1911.png" width="65" height="40" loading="lazy" alt="M1911"><span>M1911</span></li>
+          <li><img src="img/rack/deagle.png" width="72" height="42" loading="lazy" alt="Desert Eagle"><span>Desert Eagle</span></li>
+          <li><img src="img/rack/python.png" width="79" height="42" loading="lazy" alt="Colt Python"><span>Colt Python</span></li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <section class="maps wrap" id="maps">
+    <h2 data-t="maps.h">Two places to rob</h2>
+    <article class="map">
+      <div class="map-pic"><img src="img/maps/airport.webp" width="1352" height="600" loading="lazy" data-t-alt="alt.air" alt="The whole airport from above"></div>
+      <div class="map-words">
+        <h3>Kestrel Airport</h3>
+        <p data-t="air.p">3.4 by 1.5 kilometers of terminals, hangars, fuel depots, a hotel and a field hospital. There are gates, a hole in the fence, a truck that wants money, a helicopter and a cargo plane. Not all of them will take you, or your backpack.</p>
+        <p class="fact"><b>90</b> <span data-t="min">minutes</span></p>
+      </div>
+    </article>
+    <article class="map map-plant">
+      <div class="map-pic">
+        <img id="floor" src="img/maps/f1.webp" width="1120" height="787" loading="lazy" data-t-alt="alt.plant" alt="A floor of the nuclear plant from above">
+        <div class="floors" role="group" data-t-aria="floors" aria-label="Choose a floor">
+          <button type="button" data-floor="roof" aria-pressed="false" data-t="fl.roof">Rooftop</button>
+          <button type="button" data-floor="f2" aria-pressed="false" data-t="fl.f2">2 Control</button>
+          <button type="button" data-floor="f1" aria-pressed="true" data-t="fl.f1">1 Security</button>
+          <button type="button" data-floor="b1" aria-pressed="false" data-t="fl.b1">B1 Turbines</button>
+          <button type="button" data-floor="b2" aria-pressed="false" data-t="fl.b2">B2 Reactor</button>
+        </div>
+      </div>
+      <div class="map-words">
+        <h3>Blackmere Nuclear Plant</h3>
+        <p data-t="plant.p">Five floors, from the reactor hall to the roof. Finish three jobs that change every raid, such as restoring power, moving a fuel core or blowing up nests, then call the helicopter and hold the pad.</p>
+        <p class="fact"><b>30</b> <span data-t="min">minutes</span></p>
+      </div>
+    </article>
+    <div class="weather">
+      <div class="weather-pic">
+        <img id="sky" src="img/shots/weather0.webp" width="960" height="540" loading="lazy" data-t-alt="alt.sky" alt="The same road in different weather">
+      </div>
+      <div>
+        <h3 data-t="sky.h">The weather picks a side</h3>
+        <p data-t="sky.p">Rain swallows the sound of your shots. Fog and darkness shorten how far they can see, and how far you can.</p>
+        <div class="chips" role="group" data-t-aria="sky.tabs" aria-label="Choose the weather">
+          <button type="button" data-sky="0" aria-pressed="true" data-t="sky.0">Clear</button>
+          <button type="button" data-sky="1" aria-pressed="false" data-t="sky.1">Rain</button>
+          <button type="button" data-sky="2" aria-pressed="false" data-t="sky.2">Fog</button>
+          <button type="button" data-sky="3" aria-pressed="false" data-t="sky.3">Night</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="home" id="base">
+    <div class="wrap">
+      <div class="duo duo-flip">
+        <img src="img/shots/base.webp" width="1280" height="720" loading="lazy" data-t-alt="alt.base" alt="The base: a warm garage with a sofa, a stove and a jeep">
+        <div>
+          <h2 data-t="base.h">Then you come home</h2>
+          <p data-t="base.p">Hollow Creek is yours. Fill four chests, sell what you dragged out, work on your guns, and put on a record while you count it.</p>
+        </div>
+      </div>
+      <ul class="rooms">
+        <li><img src="img/ui/wardrobe.webp" width="1280" height="720" loading="lazy" data-t-alt="alt.ward" alt="The wardrobe with hairstyles and clothes"><h3 data-t="ward.h">Wardrobe</h3><p data-t="ward.p">Clothes are loot. Bring them home once and they are yours to wear.</p></li>
+        <li><img src="img/ui/shop.webp" width="1280" height="720" loading="lazy" data-t-alt="alt.shop" alt="The shop with medicine and repair kits"><h3 data-t="shop.h">Shop</h3><p data-t="shop.p">Medicine, armor, guns and ammo, paid for with what you carried out.</p></li>
+        <li><img src="img/shots/camp.webp" width="1280" height="720" loading="lazy" data-t-alt="alt.camp" alt="People around a fire in Haven Crossing"><h3>Haven Crossing</h3><p data-t="camp.p">A civilian shelter down the road, with a market and a bar. No monsters, and no shooting.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="coop" id="coop">
+    <img src="img/shots/coop.webp" width="1280" height="720" loading="lazy" data-t-alt="alt.coop" alt="Four players fight off zombies in the lobby of the plant">
+    <div class="wrap coop-words">
+      <h2 data-t="coop.h">Bring up to three friends</h2>
+      <p data-t="coop.p">Co-op over Steam or your local network. When someone goes down, there are seconds to reach them, and fewer every time. What the dead carried stays where they fell, so someone can still bring it home.</p>
+    </div>
+  </section>
+
+  <section class="end" id="wishlist">
+    <img src="img/shots/hero.webp" width="1920" height="1080" loading="lazy" alt="">
+    <div class="end-in">
+      <h2 data-t="end.h">This is your way out</h2>
+      <p data-t="end.p">Wishlist Project Extraction and Steam will tell you when it is out.</p>
+      <a class="wish wish-big" data-wishlist href="#wishlist"><span data-t="wish">Wishlist on Steam</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p data-t="foot.1">All pictures are from the game, which is still in development. Playable in English and Vietnamese.</p>
+  <p>© TinyPix</p>
+</footer>
+
+<div class="toast" role="status" hidden></div>
+<noscript><style>.hud-exit,.hud-lang,.bench,.floors,.chips{display:none}</style></noscript>
+<script src="config.js"></script>
+<script src="guns-data.js"></script>
+<script src="lang-vi.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
